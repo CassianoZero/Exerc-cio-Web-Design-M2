@@ -1,16 +1,24 @@
 h1 {
-    font-family: 'Segoe UI', Arial, sans-serif;
-    color: #000000;
+    font-family: Arial, Helvetica, sans-serif; 
+    color: rgb(0, 0, 0);
     font-size: 2rem;
     font-weight: 700;
     text-align: center;
-    margin-bottom: 20px;
     letter-spacing: 1px;
+}
+
+h3 {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgba(180, 37, 37, 0.781);
+    color: rgba(0, 0, 0, 0.781);
+    padding: 8px 10px;
+    border-radius: 15px;
+    text-align: center;
 }
 
 body {
     font-family: Arial;
-    background: #d22525;
+    background: rgb(97, 86, 86);
     text-align: center;
 }
 
@@ -20,10 +28,20 @@ nav ul {
 }
 
 nav li {
-    background-color: #ffffff;
+    background-color: rgb(1, 213, 250);
     margin: 10px 0;
     padding: 12px;
-    border-radius: 8px;
-    border: 1px solid #ddd;
+    border-radius: 25px;
+    border: 1px solid rgb(221, 221, 221);
     transition: 0.3s;
+}
+
+
+button {
+    color: white;           /* cor do texto */
+    background-color: #d22525; /* cor do botão */
+    border: none;
+    padding: 10px 15px;
+    border-radius: 6px;
+    cursor: pointer;
 }
